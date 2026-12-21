@@ -1,0 +1,69 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#111713">
+  <meta name="description" content="Portfolio of Youvraj Jaiswal, first-year B.Tech Computer Science student at Newton School of Technology.">
+  <title>Youvraj Jaiswal — Computer Science Student</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Mono:wght@400;500&family=DM+Sans:wght@400;500;600;700&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+  <script src="script.js" defer></script>
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to content</a>
+  <header class="topbar">
+    <a class="wordmark" href="#top" aria-label="Youvraj Jaiswal home"><span class="mark">YJ</span><span>Youvraj Jaiswal</span></a>
+    <button class="menu-toggle" aria-expanded="false" aria-controls="site-nav" aria-label="Open navigation"><span></span><span></span></button>
+    <nav id="site-nav" aria-label="Main navigation">
+      <a href="#about">About</a><a href="#work">Selected work</a><a href="#skills">Skills</a>
+      <a class="nav-resume" href="assets/Youvraj-Jaiswal-Resume.pdf" target="_blank" rel="noopener">Resume <span aria-hidden="true">↗</span></a>
+    </nav>
+  </header>
+
+  <main id="main">
+    <section class="hero section-wrap" id="top">
+      <div class="hero-copy">
+        <p class="eyebrow"><span class="status-dot"></span> BENGALURU, INDIA <span class="eyebrow-sep">/</span> COMPUTER SCIENCE</p>
+        <h1>Curious by nature.<br><span>Building one step</span><br>at a time.</h1>
+        <p class="intro">I’m <strong>Youvraj Jaiswal</strong>, a first-year B.Tech Computer Science student at Newton School of Technology. I’m learning by working through real code, careful debugging, and the small details that make software dependable.</p>
+        <div class="hero-actions"><a class="button button-primary" href="#work">Explore my work <span aria-hidden="true">↓</span></a><a class="button button-quiet" href="assets/Youvraj-Jaiswal-Resume.pdf" target="_blank" rel="noopener">View resume <span aria-hidden="true">↗</span></a></div>
+      </div>
+      <aside class="hero-note" aria-label="Current focus">
+        <div class="note-top"><span class="note-label">CURRENT FOCUS</span><span class="note-index">01 / 03</span></div>
+        <div class="terminal-window"><div class="terminal-bar"><i></i><i></i><i></i><span>learning.log</span></div><div class="terminal-body"><p><span class="prompt">$</span> whoami</p><p class="terminal-output">student &amp; problem solver</p><p><span class="prompt">$</span> learning</p><p class="terminal-output">bash · git · programming</p><p><span class="prompt">$</span> next_step<span class="cursor">_</span></p></div></div>
+        <p class="note-caption">Progress is built through practice, patience, and asking better questions.</p>
+      </aside>
+      <div class="hero-bottom"><span>PORTFOLIO — 2026</span><span>SCROLL TO EXPLORE <b aria-hidden="true">↓</b></span></div>
+    </section>
+
+    <section class="about section-wrap section-pad" id="about">
+      <div class="section-heading"><p class="eyebrow">01 — A LITTLE ABOUT ME</p><h2>Learning the craft<br>of <em>making things work.</em></h2></div>
+      <div class="about-content"><p class="about-lead">I’m at the beginning of my software development journey, building a solid foundation through coursework and hands-on practice.</p><p>Recent work with the NST Exercism Bash repository introduced me to reading technical instructions, checking shell syntax, reasoning about edge cases, and making small, focused improvements. I enjoy understanding why a change matters, not just making it.</p><div class="about-facts"><div><span class="fact-label">STUDYING</span><strong>B.Tech, Computer Science</strong></div><div><span class="fact-label">INSTITUTION</span><strong>Newton School of Technology</strong></div><div><span class="fact-label">STAGE</span><strong>First year</strong></div></div></div>
+    </section>
+
+    <section class="work section-pad" id="work">
+      <div class="section-wrap"><div class="work-heading"><div class="section-heading"><p class="eyebrow">02 — SELECTED TECHNICAL WORK</p><h2>Small tasks.<br><em>Useful lessons.</em></h2></div><p class="work-summary">Five pieces of practical work from an NST Exercism Bash learning project. Each one focused on a different part of contributing carefully.</p></div>
+        <div class="project-grid">
+          <article class="project-card"><div class="card-top"><span class="card-num">01</span><span class="card-type">DOCUMENTATION</span></div><h3>Pig Latin</h3><p>Reviewed the exercise’s <code>introduction.md</code>, identified its purpose and audience, and wrote a clear explanation of the documentation.</p><div class="card-foot"><span>Markdown</span><span>Technical writing</span></div></article>
+          <article class="project-card"><div class="card-top"><span class="card-num">02</span><span class="card-type">SYNTAX CHECK</span></div><h3>Resistor Color Duo</h3><p>Used Bash’s <code>-n</code> syntax check on the exercise script and documented what a syntax check confirms—and what it does not.</p><div class="card-foot"><span>Bash</span><span>CLI</span><span>Verification</span></div></article>
+          <article class="project-card"><div class="card-top"><span class="card-num">03</span><span class="card-type">EDGE CASE REVIEW</span></div><h3>Scrabble Score</h3><p>Noted that the instructions did not explain how punctuation, digits, or spaces should be handled; used <code>CAT!</code> to make the ambiguity concrete.</p><div class="card-foot"><span>Problem analysis</span><span>Documentation</span></div></article>
+          <article class="project-card"><div class="card-top"><span class="card-num">04</span><span class="card-type">SCOPE FIX</span></div><h3>Bats Extra</h3><p>Added a local declaration for <code>string</code> inside <code>batslib_is_single_line()</code> to avoid unintentionally changing a caller’s variable.</p><div class="card-foot"><span>Bash</span><span>Variable scope</span><span>Debugging</span></div></article>
+          <article class="project-card project-card-wide"><div class="card-top"><span class="card-num">05</span><span class="card-type">HELPER IMPROVEMENT</span></div><div class="wide-card-content"><h3>Transpose</h3><p>Worked on a Bash helper associated with the Transpose exercise, focusing on function scope and preventing unintended changes to variables outside the function.</p></div><div class="card-foot"><span>Bash</span><span>Shell helpers</span><span>Code review</span></div></article>
+        </div>
+        <div class="repo-note"><span class="repo-symbol" aria-hidden="true">⌘</span><p><strong>NST · Exercism Bash</strong><br>Learning tasks in documentation, syntax verification, edge-case analysis, and helper maintenance.</p><span class="repo-tag">PRACTICE PROJECT</span></div>
+      </div>
+    </section>
+
+    <section class="skills section-wrap section-pad" id="skills">
+      <div class="section-heading"><p class="eyebrow">03 — TOOLS &amp; FUNDAMENTALS</p><h2>What I’m <em>working with.</em></h2></div>
+      <div class="skills-layout"><p class="skills-note">I’m developing these skills through study and practice. The descriptions reflect my current learning stage.</p><div class="skill-list"><div class="skill-row"><span>01</span><strong>Python</strong><span class="skill-level">BEGINNER</span></div><div class="skill-row"><span>02</span><strong>Bash &amp; shell scripting</strong><span class="skill-level">BEGINNER</span></div><div class="skill-row"><span>03</span><strong>Git &amp; GitHub</strong><span class="skill-level">FOUNDATIONS</span></div><div class="skill-row"><span>04</span><strong>Command line &amp; terminal</strong><span class="skill-level">FOUNDATIONS</span></div><div class="skill-row"><span>05</span><strong>Markdown &amp; documentation</strong><span class="skill-level">PRACTICE</span></div><div class="skill-row"><span>06</span><strong>Debugging &amp; problem solving</strong><span class="skill-level">PRACTICE</span></div></div></div>
+    </section>
+
+    <section class="resume-banner"><div class="section-wrap resume-inner"><div><p class="eyebrow">A ONE-PAGE SNAPSHOT</p><h2>Want the concise version?</h2><p>My resume brings together my current studies, skills, and NST Bash project work.</p></div><a class="button button-light" href="assets/Youvraj-Jaiswal-Resume.pdf" download>Download resume <span aria-hidden="true">↓</span></a></div></section>
+  </main>
+  <footer class="footer section-wrap"><a class="wordmark" href="#top"><span class="mark">YJ</span><span>Youvraj Jaiswal</span></a><span>Built with curiosity · 2026</span><a href="#top">BACK TO TOP ↑</a></footer>
+</body>
+</html>
