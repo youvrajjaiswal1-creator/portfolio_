@@ -14,6 +14,7 @@ No access to the upstream `nst-org/exercism-bash` repository is assumed or neede
 ## Files
 
 - `index.html` — portfolio content and resume links
+- `resume.html` — readable on-page resume with PDF open and download buttons
 - `style.css` — responsive visual design
 - `script.js` — small-screen navigation
 - `assets/Youvraj-Jaiswal-Resume.pdf` — downloadable resume
